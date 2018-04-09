@@ -1,3 +1,2 @@
-**Heck by Team Snek**
-
-[Official Website](example.com)
+**A Team Sneks Production**  
+[Official website](http://example.com)
