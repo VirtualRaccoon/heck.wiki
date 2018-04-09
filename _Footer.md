@@ -1,1 +1,2 @@
-Created and maintained by VirtualRaccoon.
+**Heck by Team Snek**
+[Official Website](example.com)
