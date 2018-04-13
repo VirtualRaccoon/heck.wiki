@@ -1,9 +1,9 @@
 **For players**
-- Preface
-    - [Home](Home)
-    - [Installation](Installation)
-    - [Getting started](Getting started)
-    - [Configuration](Configuration)
+Preface
+- [Home](Home)
+- [Installation](Installation)
+- [Getting started](Getting-started)
+- [Configuration](Configuration)
 
 **For developers**
 - [Writing a patch](#example)
