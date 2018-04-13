@@ -1,10 +1,14 @@
-**For players**
+**Introduction**
 - [Home](Home)
 - [Installation](Installation)
 - [Getting started](Getting-started)
 - [Configuration](Configuration)
 
+**Learning more**
+- [Targeting players with keywords](Targeting-players-with-keywords)
+- [Installing third-party modules](Installing-third-party-modules)
+
 **For developers**
-- [Writing a patch](#example)
-- [Creating a custom module](#example)
-- [Adding your own keywords](#example)
+- [Installing the development version](Installing-the-development-version)
+- [Creating a custom module](Creating-a-custom-module)
+- [Adding your own keywords](Adding-your-own-keywords)
