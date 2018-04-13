@@ -1,6 +1,4 @@
 **For players**
-
-*Preface*
 - [Home](Home)
 - [Installation](Installation)
 - [Getting started](Getting-started)
